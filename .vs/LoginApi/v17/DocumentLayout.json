@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Bhagya\\Projects\\Angular \u002B .Net Projects\\BackEnd\\LoginApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{851F3276-347B-4485-BE4B-F52939C40DF3}|LoginApi.csproj|d:\\bhagya\\projects\\angular \u002B .net projects\\backend\\loginapi\\services\\twofactorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{851F3276-347B-4485-BE4B-F52939C40DF3}|LoginApi.csproj|solutionrelative:services\\twofactorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{851F3276-347B-4485-BE4B-F52939C40DF3}|LoginApi.csproj|d:\\bhagya\\projects\\angular \u002B .net projects\\backend\\loginapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{851F3276-347B-4485-BE4B-F52939C40DF3}|LoginApi.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{851F3276-347B-4485-BE4B-F52939C40DF3}|LoginApi.csproj|d:\\bhagya\\projects\\angular \u002B .net projects\\backend\\loginapi\\models\\twofactorrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{851F3276-347B-4485-BE4B-F52939C40DF3}|LoginApi.csproj|solutionrelative:models\\twofactorrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{851F3276-347B-4485-BE4B-F52939C40DF3}|LoginApi.csproj|d:\\bhagya\\projects\\angular \u002B .net projects\\backend\\loginapi\\models\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{851F3276-347B-4485-BE4B-F52939C40DF3}|LoginApi.csproj|solutionrelative:models\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{851F3276-347B-4485-BE4B-F52939C40DF3}|LoginApi.csproj|d:\\bhagya\\projects\\angular \u002B .net projects\\backend\\loginapi\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{851F3276-347B-4485-BE4B-F52939C40DF3}|LoginApi.csproj|solutionrelative:models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{851F3276-347B-4485-BE4B-F52939C40DF3}|LoginApi.csproj|d:\\bhagya\\projects\\angular \u002B .net projects\\backend\\loginapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{851F3276-347B-4485-BE4B-F52939C40DF3}|LoginApi.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{851F3276-347B-4485-BE4B-F52939C40DF3}|LoginApi.csproj|d:\\bhagya\\projects\\angular \u002B .net projects\\backend\\loginapi\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{851F3276-347B-4485-BE4B-F52939C40DF3}|LoginApi.csproj|solutionrelative:controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{851F3276-347B-4485-BE4B-F52939C40DF3}|LoginApi.csproj|d:\\bhagya\\projects\\angular \u002B .net projects\\backend\\loginapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{851F3276-347B-4485-BE4B-F52939C40DF3}|LoginApi.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TwoFactorService.cs",
+              "DocumentMoniker": "D:\\Bhagya\\Projects\\Angular \u002B .Net Projects\\BackEnd\\LoginApi\\Services\\TwoFactorService.cs",
+              "RelativeDocumentMoniker": "Services\\TwoFactorService.cs",
+              "ToolTip": "D:\\Bhagya\\Projects\\Angular \u002B .Net Projects\\BackEnd\\LoginApi\\Services\\TwoFactorService.cs",
+              "RelativeToolTip": "Services\\TwoFactorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T10:42:17.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Bhagya\\Projects\\Angular \u002B .Net Projects\\BackEnd\\LoginApi\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "D:\\Bhagya\\Projects\\Angular \u002B .Net Projects\\BackEnd\\LoginApi\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T10:41:58.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TwoFactorRequest.cs",
+              "DocumentMoniker": "D:\\Bhagya\\Projects\\Angular \u002B .Net Projects\\BackEnd\\LoginApi\\Models\\TwoFactorRequest.cs",
+              "RelativeDocumentMoniker": "Models\\TwoFactorRequest.cs",
+              "ToolTip": "D:\\Bhagya\\Projects\\Angular \u002B .Net Projects\\BackEnd\\LoginApi\\Models\\TwoFactorRequest.cs",
+              "RelativeToolTip": "Models\\TwoFactorRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T10:41:51.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "D:\\Bhagya\\Projects\\Angular \u002B .Net Projects\\BackEnd\\LoginApi\\Models\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "Models\\LoginResponse.cs",
+              "ToolTip": "D:\\Bhagya\\Projects\\Angular \u002B .Net Projects\\BackEnd\\LoginApi\\Models\\LoginResponse.cs",
+              "RelativeToolTip": "Models\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T10:41:35.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\Bhagya\\Projects\\Angular \u002B .Net Projects\\BackEnd\\LoginApi\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "Models\\LoginRequest.cs",
+              "ToolTip": "D:\\Bhagya\\Projects\\Angular \u002B .Net Projects\\BackEnd\\LoginApi\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T10:41:21.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Bhagya\\Projects\\Angular \u002B .Net Projects\\BackEnd\\LoginApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Bhagya\\Projects\\Angular \u002B .Net Projects\\BackEnd\\LoginApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T10:41:07.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthenticationController.cs",
+              "DocumentMoniker": "D:\\Bhagya\\Projects\\Angular \u002B .Net Projects\\BackEnd\\LoginApi\\Controllers\\AuthenticationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthenticationController.cs",
+              "ToolTip": "D:\\Bhagya\\Projects\\Angular \u002B .Net Projects\\BackEnd\\LoginApi\\Controllers\\AuthenticationController.cs",
+              "RelativeToolTip": "Controllers\\AuthenticationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T10:40:51.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Bhagya\\Projects\\Angular \u002B .Net Projects\\BackEnd\\LoginApi\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Bhagya\\Projects\\Angular \u002B .Net Projects\\BackEnd\\LoginApi\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-05T10:35:20.386Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
